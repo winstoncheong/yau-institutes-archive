@@ -16,6 +16,7 @@ Live search page: https://winstoncheong.github.io/yau-institutes-archive/
 |---|---|---|
 | ICBS congress talks (#ICBS2024/2025/2026) | YouTube (BIMSA channel) | Indexed, 1,143 talks in `talks.json` |
 | Mathematical Physics School | YouTube | Indexed, 899 videos in `mathematical-physics-school.json` |
+| BIMSA seminars/courses (non-ICBS) | YouTube (BIMSA channel) | Indexed, 361 videos in `bimsa-youtube-non-icbs.json` |
 | BIMSA | Bilibili | Account identified (1,498 videos); largely duplicates YouTube |
 | YMSC (丘成桐数学科学中心), posts ICBS domestically | Bilibili | Sweep in progress |
 | SIMIS (数学与交叉学科研究院, Chinese name only) | Bilibili | Sweep in progress |
