@@ -15,3 +15,30 @@ unified program site. Tracked so far:
 Candidates not yet tracked: Tsinghua University (YMSC/Qiuzhen material),
 Qiuzhen College Tsinghua University, Yau Award, KouShare (Chinese
 academic video platform carrying SIMIS/ICCM material).
+
+## Bilibili (checked 2026-12-22 via browser)
+
+Full talks posted by official accounts; space.bilibili.com returns 412
+to bots, search.bilibili.com works.
+
+- BIMSA (北京雁栖湖应用数学研究院, verified) — 1,498 videos —
+  https://space.bilibili.com/677074443
+- 丘成桐数学科学中心 (YMSC, verified) — 172 videos, posts ICBS talks —
+  https://space.bilibili.com/301113942
+- Bili_求真讲座 (Qiuzhen lectures) — 672 videos —
+  https://space.bilibili.com/348446182
+- 数学与交叉学科研究院 (SIMIS, verified, Chinese name only) — 391 videos —
+  https://space.bilibili.com/1617416313
+- No dedicated ICBS or ICCM account.
+
+## KouShare (checked 2026-12-22 via browser)
+
+Official rooms with full replays; search in Chinese, Latin "ICBS"
+returns nothing. EdgeOne human-check on entry.
+
+- BIMSA — https://www.koushare.com/space/329643
+- ICBS 2024 — https://www.koushare.com/space/342209
+- ICBS 2025 — https://www.koushare.com/space/395006
+- ICBS 2026 — https://www.koushare.com/space/442603
+- YMSC — https://www.koushare.com/space/329644
+- No SIMIS or ICCM presence.
